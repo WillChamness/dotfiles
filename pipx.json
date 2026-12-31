@@ -4,6 +4,8 @@
         "frogmouth": {
             "metadata": {
                 "backend": "pip",
+                "environment": null,
+                "exposure_enabled": true,
                 "injected_packages": {},
                 "main_package": {
                     "app_paths": [
@@ -40,8 +42,16 @@
                         "markdown-it",
                         "pygmentize"
                     ],
+                    "completion_paths": [],
+                    "completion_paths_of_dependencies": {},
+                    "completions": [],
+                    "completions_of_dependencies": [],
+                    "cooldown_days": null,
+                    "expected_apps": [],
                     "include_apps": true,
                     "include_dependencies": false,
+                    "include_resources_from": [],
+                    "lock_file": null,
                     "man_pages": [],
                     "man_pages_of_dependencies": [],
                     "man_paths": [],
@@ -53,7 +63,7 @@
                     "pip_args": [],
                     "suffix": ""
                 },
-                "pipx_metadata_version": "0.6",
+                "pipx_metadata_version": "0.12",
                 "python_version": "Python 3.14.2",
                 "source_interpreter": {
                     "__Path__": "/usr/bin/python3.14",
@@ -65,6 +75,8 @@
         "pulsemixer": {
             "metadata": {
                 "backend": "pip",
+                "environment": null,
+                "exposure_enabled": true,
                 "injected_packages": {},
                 "main_package": {
                     "app_paths": [
@@ -78,8 +90,16 @@
                         "pulsemixer"
                     ],
                     "apps_of_dependencies": [],
+                    "completion_paths": [],
+                    "completion_paths_of_dependencies": {},
+                    "completions": [],
+                    "completions_of_dependencies": [],
+                    "cooldown_days": null,
+                    "expected_apps": [],
                     "include_apps": true,
                     "include_dependencies": false,
+                    "include_resources_from": [],
+                    "lock_file": null,
                     "man_pages": [],
                     "man_pages_of_dependencies": [],
                     "man_paths": [],
@@ -91,7 +111,7 @@
                     "pip_args": [],
                     "suffix": ""
                 },
-                "pipx_metadata_version": "0.6",
+                "pipx_metadata_version": "0.12",
                 "python_version": "Python 3.14.2",
                 "source_interpreter": {
                     "__Path__": "/usr/bin/python3.14",
@@ -103,6 +123,8 @@
         "pyscanr": {
             "metadata": {
                 "backend": "pip",
+                "environment": null,
+                "exposure_enabled": true,
                 "injected_packages": {},
                 "main_package": {
                     "app_paths": [
@@ -125,8 +147,16 @@
                     "apps_of_dependencies": [
                         "scapy"
                     ],
+                    "completion_paths": [],
+                    "completion_paths_of_dependencies": {},
+                    "completions": [],
+                    "completions_of_dependencies": [],
+                    "cooldown_days": null,
+                    "expected_apps": [],
                     "include_apps": true,
                     "include_dependencies": false,
+                    "include_resources_from": [],
+                    "lock_file": null,
                     "man_pages": [],
                     "man_pages_of_dependencies": [
                         "man1/scapy.1"
@@ -147,7 +177,7 @@
                     "pip_args": [],
                     "suffix": ""
                 },
-                "pipx_metadata_version": "0.6",
+                "pipx_metadata_version": "0.12",
                 "python_version": "Python 3.14.2",
                 "source_interpreter": {
                     "__Path__": "/usr/bin/python3.14",
@@ -159,6 +189,8 @@
         "tcpgen": {
             "metadata": {
                 "backend": "pip",
+                "environment": null,
+                "exposure_enabled": true,
                 "injected_packages": {},
                 "main_package": {
                     "app_paths": [
@@ -172,8 +204,16 @@
                         "tcpgen"
                     ],
                     "apps_of_dependencies": [],
+                    "completion_paths": [],
+                    "completion_paths_of_dependencies": {},
+                    "completions": [],
+                    "completions_of_dependencies": [],
+                    "cooldown_days": null,
+                    "expected_apps": [],
                     "include_apps": true,
                     "include_dependencies": false,
+                    "include_resources_from": [],
+                    "lock_file": null,
                     "man_pages": [],
                     "man_pages_of_dependencies": [],
                     "man_paths": [],
@@ -185,7 +225,7 @@
                     "pip_args": [],
                     "suffix": ""
                 },
-                "pipx_metadata_version": "0.6",
+                "pipx_metadata_version": "0.12",
                 "python_version": "Python 3.14.2",
                 "source_interpreter": {
                     "__Path__": "/usr/bin/python3.14",
@@ -197,6 +237,8 @@
         "yt-dlp": {
             "metadata": {
                 "backend": "pip",
+                "environment": null,
+                "exposure_enabled": true,
                 "injected_packages": {},
                 "main_package": {
                     "app_paths": [
@@ -210,8 +252,16 @@
                         "yt-dlp"
                     ],
                     "apps_of_dependencies": [],
+                    "completion_paths": [],
+                    "completion_paths_of_dependencies": {},
+                    "completions": [],
+                    "completions_of_dependencies": [],
+                    "cooldown_days": null,
+                    "expected_apps": [],
                     "include_apps": true,
                     "include_dependencies": false,
+                    "include_resources_from": [],
+                    "lock_file": null,
                     "man_pages": [
                         "man1/yt-dlp.1"
                     ],
@@ -230,7 +280,7 @@
                     "pip_args": [],
                     "suffix": ""
                 },
-                "pipx_metadata_version": "0.6",
+                "pipx_metadata_version": "0.12",
                 "python_version": "Python 3.14.2",
                 "source_interpreter": {
                     "__Path__": "/usr/bin/python3.14",

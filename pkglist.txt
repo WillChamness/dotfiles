@@ -23,6 +23,7 @@ dosfstools
 dunst
 efibootmgr
 ex-vi-compat
+exfatprogs
 fakeroot
 fastfetch
 feh

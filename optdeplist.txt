@@ -11,5 +11,6 @@ python-inflect
 qt5-svg
 rtkit
 ruby-stdlib
+w3m
 xdg-desktop-portal-gnome
 xorg-xwayland
